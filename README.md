@@ -24,7 +24,7 @@ A modern, high-performance web dashboard engineered for **Revenue-Based Financin
 
 ---
 
-## 🌟 Overview
+## Overview
 
 The **Loan Management Dashboard** serves as the central administrative hub for revenue financing operations. It empowers administrators and underwriters to monitor system health, evaluate funding requests, manage borrower portfolios, audit transactions, and configure platform content with real-time data sync and responsive design.
 
